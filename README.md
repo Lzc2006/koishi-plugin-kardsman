@@ -33,7 +33,7 @@ npm install koishi-plugin-kardsman
 
 直接把 KARDS 游戏里的卡组代码发到群里就行了，机器人会自动生成预览图。比如有人发：
 
-> 求卡组 %%14|2S303NgSwCxr;2Z3X4ArK;2V3f4vnloUxoza;ux
+>吴迪德芬车 %%19|2S303NgSwCxr;2Z3X4ArK;2V3f4vnloUxoza;ux Koishi
 
 插件会立即回复一张卡组预览图。
 
