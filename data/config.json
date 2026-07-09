@@ -1,0 +1,13 @@
+{
+  "fillerCard": null,
+  "userFillers": {},
+  "missingCards": {},
+  "cardCorrections": {},
+  "sync": {
+    "lastSyncTime": "2026-07-10T03:07:24.000Z",
+    "lastTotalCount": 1613,
+    "checkIntervalHours": 24,
+    "autoSyncOnMismatch": true,
+    "autoFetchMissingCards": true
+  }
+}

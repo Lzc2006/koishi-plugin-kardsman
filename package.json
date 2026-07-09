@@ -1,0 +1,77 @@
+{
+  "name": "koishi-plugin-kardsman",
+  "version": "3.0.0",
+  "description": "KARDS 卡牌游戏助手：解析 %% 卡组代码并生成卡组预览图，支持自动同步卡牌数据库、定时检测版本更新、按需补卡",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "data/cards.json",
+    "data/config.json",
+    "data/kards/bg.png",
+    "data/kards/bunker.png",
+    "data/kards/KardsLogoBlack.png",
+    "data/kards/RarityIcons_Elite.webp",
+    "data/kards/RarityIcons_Special.webp",
+    "data/kards/RarityIcons_Limited.webp",
+    "data/kards/RarityIcons_Standard.webp",
+    "data/tablecloths/tablecloth_1.jpeg",
+    "data/tablecloths/tablecloth_2.jpeg",
+    "data/tablecloths/tablecloth_3.jpeg",
+    "data/tablecloths/tablecloth_4.jpeg",
+    "data/tablecloths/tablecloth_5.jpeg",
+    "data/tablecloths/tablecloth_6.jpeg",
+    "data/tablecloths/tablecloth_7.jpeg",
+    "data/tablecloths/tablecloth_8.jpeg",
+    "data/tablecloths/tablecloth_9.jpeg",
+    "data/tablecloths/tablecloth_10.jpeg",
+    "data/tablecloths/tablecloth_11.jpeg",
+    "data/tablecloths/tablecloth_12.jpeg",
+    "data/tablecloths/tablecloth_13.jpeg",
+    "data/tablecloths/tablecloth_14.jpeg",
+    "data/tablecloths/tablecloth_15.jpeg",
+    "data/tablecloths/tablecloth_16.jpeg",
+    "data/tablecloths/tablecloth_17.jpeg",
+    "data/tablecloths/tablecloth_18.jpeg",
+    "data/tablecloths/tablecloth_19.jpeg",
+    "data/tablecloths/tablecloth_20.jpeg",
+    "data/tablecloths/tablecloth_21.jpeg",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "dev": "ts-node -r tsconfig-paths/register src/index.ts",
+    "sync": "ts-node -r tsconfig-paths/register src/sync-runner.ts",
+    "test:deck": "ts-node scripts/test_deck.ts"
+  },
+  "keywords": [
+    "koishi",
+    "kards",
+    "plugin"
+  ],
+  "author": "Kardsman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/koishi-plugin-kardsman"
+  },
+  "homepage": "https://github.com/yourusername/koishi-plugin-kardsman#readme",
+  "bugs": {
+    "url": "https://github.com/yourusername/koishi-plugin-kardsman/issues"
+  },
+  "peerDependencies": {
+    "koishi": "^4.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.18.1",
+    "sharp": "^0.32.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/sharp": "^0.32.0",
+    "koishi": "^4.18.0",
+    "ts-node": "^10.9.1",
+    "tsconfig-paths": "^3.14.1",
+    "typescript": "^5.9.3"
+  }
+}

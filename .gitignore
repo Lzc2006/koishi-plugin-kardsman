@@ -1,0 +1,10 @@
+node_modules/
+data/kards_cn/
+data/output/
+data/temp/
+data/userFillers/
+data/cardCorrections/
+data/missingCards/
+data/customBg/
+*.js.map
+.tsbuildinfo
